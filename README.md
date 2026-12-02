@@ -19,3 +19,32 @@ Sign in to GitHub CLI with an account that can access this private repository, t
     sha256sum -c SHA256SUMS.txt
 
 The two APKS files are the archive scope. Source code, separate APK files and local work directories are not included.
+
+<!-- archive:virtualmaster:begin -->
+## virtualmaster
+
+Release: https://github.com/hoafff/virtual-master-archive/releases/tag/workspace-2026-12-02
+
+Archive: `virtualmaster-2026-12-02.tar.zst`
+SHA-256: `45fa9d14bdfbb1a871d9928bd6adb4afd4ac438521e740ddde27bcc76453355a`
+
+Archived paths, relative to `/home/hoaff`:
+
+- `Documents/ChatGPT/brocook/work/virtual-master-r2`
+- `Documents/ChatGPT/brocook/outputs/VirtualMaster-3.2.91-noads`
+- `Documents/ChatGPT/brocook/outputs/VirtualMaster-3.2.91-noads-r2`
+
+The archive includes hidden files, Git data inside these paths, file permissions, ACLs, extended attributes and symbolic links.
+External targets of symbolic links are not copied. All file contents were checked against the embedded manifest before upload.
+
+Download and verify:
+
+    gh release download workspace-2026-12-02 --repo hoafff/virtual-master-archive --pattern 'virtualmaster-2026-12-02.tar.zst*'
+    sha256sum -c virtualmaster-2026-12-02.tar.zst.sha256
+
+Restore into a review directory:
+
+    mkdir -p restored
+    tar --zstd --acls --xattrs -xpf virtualmaster-2026-12-02.tar.zst -C restored
+
+<!-- archive:virtualmaster:end -->
