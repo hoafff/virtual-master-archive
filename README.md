@@ -18,7 +18,7 @@ Sign in to GitHub CLI with an account that can access this private repository, t
     gh release download archive-2026-12-02 --repo hoafff/virtual-master-archive
     sha256sum -c SHA256SUMS.txt
 
-The two APKS files are the archive scope. Source code, separate APK files and local work directories are not included.
+The initial archive-2026-12-02 release contains the two APKS files. The workspace-2026-12-02 release below additionally preserves source code, separate APK files and local work directories.
 
 <!-- archive:virtualmaster:begin -->
 ## virtualmaster
